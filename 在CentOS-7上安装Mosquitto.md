@@ -1,3 +1,5 @@
+Mosquitto是用C语言实现的MQTT物联网协议v3.1和v5.0 的消息代理服务器。
+
 CentOS上目前好像没有最新的Mosquitto版本。
 
 [root@gitlab ~]# yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm -y
