@@ -61,6 +61,8 @@ mosquitto.x86_64                        1.6.10-1.el7                   @epel
 启动 mosquitto 主程序：
 
 [root@gitlab yum.repos.d]# mosquitto
+
+
 1614471496: mosquitto version 1.6.10 starting
 1614471496: Using default config.
 1614471496: Opening ipv4 listen socket on port 1883.
